@@ -1,0 +1,1 @@
+Reservado para enemigos. Sin implementación en la base técnica inicial.

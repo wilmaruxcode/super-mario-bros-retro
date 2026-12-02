@@ -1,0 +1,21 @@
+{
+  "name": "mario-clasico",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Base técnica del proyecto Mario Clásico (Phaser + Vite). Sin mecánicas de juego definitivas.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

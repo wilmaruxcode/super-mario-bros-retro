@@ -1,0 +1,1 @@
+Assets de personajes (originales o con licencia). Carpeta vacía hasta recursos autorizados.

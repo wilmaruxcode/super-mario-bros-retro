@@ -1,0 +1,1 @@
+Assets de interfaz. Carpeta vacía hasta recursos autorizados.

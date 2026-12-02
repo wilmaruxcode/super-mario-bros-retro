@@ -1,0 +1,1 @@
+Reservado para sistemas de juego (puntuación, vidas, etc.). Sin implementación aún.

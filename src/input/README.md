@@ -1,0 +1,1 @@
+Reservado para entrada (teclado, táctil, gamepad). Sin implementación aún.

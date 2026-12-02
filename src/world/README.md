@@ -1,0 +1,1 @@
+Reservado para mundo y niveles. Sin implementación aún.

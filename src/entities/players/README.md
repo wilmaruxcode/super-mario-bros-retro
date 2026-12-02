@@ -1,0 +1,1 @@
+Reservado para entidades jugables. Sin implementación en la base técnica inicial.

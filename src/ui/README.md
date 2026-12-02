@@ -1,0 +1,1 @@
+Reservado para interfaz de usuario en juego. Sin implementación aún.

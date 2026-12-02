@@ -1,0 +1,1 @@
+Reservado para configuración y utilidades de física. Sin implementación aún.

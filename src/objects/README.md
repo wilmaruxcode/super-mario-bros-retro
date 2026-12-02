@@ -1,0 +1,1 @@
+Reservado para objetos interactivos del nivel. Sin implementación aún.

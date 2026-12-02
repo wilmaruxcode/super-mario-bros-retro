@@ -1,0 +1,1 @@
+Fondos y parallax. Carpeta vacía hasta recursos autorizados.

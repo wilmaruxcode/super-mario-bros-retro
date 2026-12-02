@@ -1,0 +1,1 @@
+Las pruebas automatizadas se añadirán según criterios de aceptación aprobados. Sin framework de tests en la base técnica inicial.
