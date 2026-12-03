@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "world-1-1",
+  "label": "World 1-1",
+  "status": "scaffold",
+  "map": {
+    "widthInTiles": null,
+    "heightInTiles": null,
+    "tileWidth": null,
+    "tileHeight": null
+  },
+  "tilesets": [],
+  "layers": {
+    "visual": [],
+    "collision": []
+  },
+  "placements": {
+    "blocks": [],
+    "pipes": [],
+    "coins": [],
+    "platforms": [],
+    "enemies": [],
+    "interactive": []
+  },
+  "spawn": null,
+  "goal": null,
+  "sections": []
+}

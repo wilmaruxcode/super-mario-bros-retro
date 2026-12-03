@@ -26,6 +26,7 @@ Mientras la visión PDF esté en borrador, un Markdown en `aprobado` no implica 
 | [docs/02-especificaciones/](docs/02-especificaciones/) | Especificaciones futuras por área |
 | [docs/03-planificacion/](docs/03-planificacion/) | Planificación a partir de specs aprobadas |
 | [docs/04-verificacion/](docs/04-verificacion/) | Verificación ligada a criterios de aceptación |
+| MAP-001 (borrador) | [docs/02-especificaciones/mapa/MAP-001_especificacion_mapa_world_1-1_v0_1.md](docs/02-especificaciones/mapa/MAP-001_especificacion_mapa_world_1-1_v0_1.md) |
 
 Documento base: [docs/00-vision/vision_general_mario_clasico_v1.pdf](docs/00-vision/vision_general_mario_clasico_v1.pdf)
 

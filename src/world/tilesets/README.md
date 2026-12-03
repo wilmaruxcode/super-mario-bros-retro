@@ -1,0 +1,1 @@
+Carga y registro de tilesets (`TilesetRegistry`, `TilesetLoader`). Texturas solo cuando `status: ready` y URL autorizada en datos del nivel.

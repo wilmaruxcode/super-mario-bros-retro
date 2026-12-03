@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | Estado | aprobado |
-| Versión | 1.3 |
+| Versión | 1.4 |
 
 Las definiciones del **§7 del PDF** aparecen en la primera tabla. Las **decisiones posteriores** aprobadas explícitamente por el equipo se documentan en secciones aparte; **no** se atribuyen al §7 de la visión. Nada aquí es una propuesta pendiente de aprobación.
 
@@ -45,6 +45,15 @@ Aprobación explícita del usuario; **no** figuran en la sección 7 del PDF de v
 
 El detalle de presentación visual se desarrollará en la especificación de personaje (`PER`) y visual (`VIS`).
 
+## Decisiones de mapa (aprobación posterior al extracto del PDF)
+
+Aprobación explícita del equipo; **no** sustituye la spec MAP ni el plano de nivel. Detalle en MAP-001 (borrador).
+
+| Tema | Definición actual |
+|------|-------------------|
+| Referencia estructural | El mapa inicial se diseñará con **recreación estructural** de World 1-1 (NES, 1985): progresión y distribución general de referencia, **sin** copia píxel a píxel ni extracción de assets de Nintendo. |
+| Trazabilidad | [../02-especificaciones/mapa/MAP-001_especificacion_mapa_world_1-1_v0_1.md](../02-especificaciones/mapa/MAP-001_especificacion_mapa_world_1-1_v0_1.md) (REQ-MAP-003). |
+
 ## Referencia al alcance declarado en la visión
 
 La visión (sección 3) declara qué está incluido y qué queda fuera del alcance inicial. Ese detalle vive en el PDF; este archivo no lo reinterpreta ni lo amplía.
@@ -61,3 +70,4 @@ Las decisiones aún abiertas están en [pendientes.md](pendientes.md). Las ideas
 | 1.1 | 2026-11-29 | aprobado | Aclareo: aprobado del extracto ≠ visión completa aprobada. |
 | 1.2 | 2026-12-01 | aprobado | Stack técnico inicial (Phaser, Vite, JS, Vercel) según GUI-TEC-001. |
 | 1.3 | 2026-12-02 | aprobado | Paridad mecánica Mario/Luigi; diferencias solo visuales (decisión posterior al PDF). |
+| 1.4 | 2026-12-02 | aprobado | Recreación estructural World 1-1; trazabilidad MAP-001. |
