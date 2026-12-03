@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | Estado | aprobado |
-| Versión | 1.2 |
+| Versión | 1.3 |
 | Código de área | `TEC` |
 | Prefijo de requisitos | `REQ-TEC-NNN` |
 
@@ -15,6 +15,7 @@
 |-----------|-------------|
 | [guia_tecnica_mario_clasico_v1_0.md](guia_tecnica_mario_clasico_v1_0.md) | GUI-TEC-001: arquitectura, estructura inicial, reglas para agentes, Vercel y criterios de la primera entrega técnica. |
 | [versiones-verificadas.md](versiones-verificadas.md) | Registro de versiones de Phaser, Vite y Node.js (consulta oficial). |
+| [informe-cierre-etapa-tecnica-v1.md](informe-cierre-etapa-tecnica-v1.md) | Bitácora verificable del cierre de la etapa técnica inicial. |
 
 ## Stack confirmado (decisión de equipo)
 
@@ -51,3 +52,4 @@ Requisitos formales `REQ-TEC-NNN` se redactarán con la [plantilla](../_plantill
 | 1.0 | 2026-11-29 | aprobado | Placeholder del área (sin elección de tecnología). |
 | 1.1 | 2026-11-29 | aprobado | Código `TEC` e IDs de requisitos. |
 | 1.2 | 2026-12-01 | aprobado | Stack Phaser + Vite + JS; guía GUI-TEC-001 y tabla Vercel. |
+| 1.3 | 2026-12-02 | aprobado | Enlace al informe de cierre de etapa técnica. |

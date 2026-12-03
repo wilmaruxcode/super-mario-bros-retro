@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | Estado | aprobado |
-| Versión | 1.3 |
+| Versión | 1.5 |
 
 Proyecto fan no oficial de un videojuego de plataformas 2D inspirado en la experiencia clásica de Super Mario Bros. de NES. **Sin afiliación ni respaldo de Nintendo.**
 
@@ -37,17 +37,18 @@ Documento base: [docs/00-vision/vision_general_mario_clasico_v1.pdf](docs/00-vis
 | Área técnica (`TEC`) | [docs/02-especificaciones/tecnico/](docs/02-especificaciones/tecnico/) |
 | Reglas para agentes | [AGENTS.md](AGENTS.md) |
 | Versiones verificadas | [docs/02-especificaciones/tecnico/versiones-verificadas.md](docs/02-especificaciones/tecnico/versiones-verificadas.md) |
+| Cierre etapa técnica | [docs/02-especificaciones/tecnico/informe-cierre-etapa-tecnica-v1.md](docs/02-especificaciones/tecnico/informe-cierre-etapa-tecnica-v1.md) |
 
 Stack: Phaser · JavaScript (ESM) · Vite · publicación prevista en Vercel (`dist/`).
 
 ### Comandos locales
 
-Requiere Node.js LTS compatible (ver versiones verificadas). Tras `npm install`:
+Requiere Node.js compatible con Vite 6.4.6 (ver [versiones verificadas](docs/02-especificaciones/tecnico/versiones-verificadas.md)). Tras `npm install`:
 
 ```bash
-npm run dev      # servidor de desarrollo
+npm run dev      # http://localhost:5173 — no abrir index.html con file://
 npm run build    # salida en dist/
-npm run preview  # vista previa de producción
+npm run preview  # vista previa de la build de producción
 ```
 
 ## Historial
@@ -58,3 +59,5 @@ npm run preview  # vista previa de producción
 | 1.1 | 2026-11-29 | aprobado | Enlace a convenciones: estados, IDs e historial. |
 | 1.2 | 2026-11-29 | aprobado | Aclareo visión/extractos; nota de ubicación de convenciones. |
 | 1.3 | 2026-12-01 | aprobado | Base técnica Phaser+Vite; enlaces TEC y comandos locales. |
+| 1.4 | 2026-12-02 | aprobado | Aclaración file:// vs servidor; enlace a requisitos Node (Vite 6.4.6). |
+| 1.5 | 2026-12-02 | aprobado | Informe de cierre etapa técnica; paquete ZIP dedicado (local). |

@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | Estado | aprobado |
-| Versión | 1.2 |
+| Versión | 1.3 |
 
 Checklist abierto tomado de la visión general del producto (v1.0), sección 8. No se rellenan respuestas aquí ni se convierten propuestas en decisiones confirmadas sin aprobación.
 
@@ -11,7 +11,7 @@ Fuente: [../00-vision/vision_general_mario_clasico_v1.pdf](../00-vision/vision_g
 
 | Estado del ítem | Decisión pendiente | Carpeta de especificación futura |
 |-----------------|--------------------|----------------------------------|
-| Abierta | Diferencias exactas entre Mario y Luigi: estadísticas, habilidades y poderes. | [../02-especificaciones/personaje/](../02-especificaciones/personaje/) (`PER`) |
+| Cerrada | Diferencias mecánicas entre Mario y Luigi (paridad confirmada). Ver [confirmadas.md](confirmadas.md). | [../02-especificaciones/personaje/](../02-especificaciones/personaje/) (`PER`) |
 | Abierta | Controles y compatibilidad: teclado, mando y/o pantalla táctil. | [../02-especificaciones/controles/](../02-especificaciones/controles/) (`CTR`) |
 | Abierta | Lista definitiva de enemigos y comportamiento de cada uno. | [../02-especificaciones/enemigos/](../02-especificaciones/enemigos/) (`ENE`) |
 | Abierta | Poderes, objetos, bloques y elementos interactivos. | [../02-especificaciones/poderes-objetos/](../02-especificaciones/poderes-objetos/) (`POD`) |
@@ -44,3 +44,4 @@ Cuando una decisión se apruebe, actualizar [confirmadas.md](confirmadas.md) y/o
 | 1.0 | 2026-11-29 | aprobado | Checklist de la sección 8 (y temas §5) de la visión v1.0, con códigos de área. |
 | 1.1 | 2026-11-29 | aprobado | Enlace a áreas MOV, CAM, UI por cobertura del alcance §3 (sin requisitos). |
 | 1.2 | 2026-12-01 | aprobado | Cierre de stack base TEC; resolución interna sigue abierta (VIS/TEC). |
+| 1.3 | 2026-12-02 | aprobado | Cierre de paridad Mario/Luigi; presentación visual sigue en PER/VIS. |

@@ -3,9 +3,9 @@
 | Campo | Valor |
 |-------|--------|
 | Estado | aprobado |
-| Versión | 1.2 |
+| Versión | 1.3 |
 
-Solo se listan definiciones ya cerradas en la visión general del producto (v1.0). Nada aquí es una propuesta pendiente de aprobación. **No se añaden decisiones nuevas** que no figuren en la visión.
+Las definiciones del **§7 del PDF** aparecen en la primera tabla. Las **decisiones posteriores** aprobadas explícitamente por el equipo se documentan en secciones aparte; **no** se atribuyen al §7 de la visión. Nada aquí es una propuesta pendiente de aprobación.
 
 **Aclaración de estado:** el estado `aprobado` de este archivo significa que el extracto es fiel a la sección 7 del PDF. **No** sustituye ni aprueba la visión completa: el PDF sigue en `borrador inicial` hasta cumplir el criterio del §9. Ver [../convenciones-documentales.md](../convenciones-documentales.md).
 
@@ -34,6 +34,17 @@ Además de la visión (§7), el equipo cerró el stack de la primera entrega té
 
 La resolución interna de renderizado y detalles de estructura de carpetas de assets siguen sujetos a especificación visual y técnica (`VIS`, `TEC`).
 
+## Decisiones de personaje (aprobación posterior al extracto del PDF)
+
+Aprobación explícita del usuario; **no** figuran en la sección 7 del PDF de visión v1.0.
+
+| Tema | Definición actual |
+|------|-------------------|
+| Paridad Mario / Luigi | Mismas capacidades y mecánicas; sin ventajas de velocidad, salto, fuerza, poderes ni estadísticas. |
+| Diferencias Mario / Luigi | Exclusivamente visuales y de presentación (sprites, paleta, animaciones de apariencia, etc.). |
+
+El detalle de presentación visual se desarrollará en la especificación de personaje (`PER`) y visual (`VIS`).
+
 ## Referencia al alcance declarado en la visión
 
 La visión (sección 3) declara qué está incluido y qué queda fuera del alcance inicial. Ese detalle vive en el PDF; este archivo no lo reinterpreta ni lo amplía.
@@ -49,3 +60,4 @@ Las decisiones aún abiertas están en [pendientes.md](pendientes.md). Las ideas
 | 1.0 | 2026-11-29 | aprobado | Extracción de la sección 7 de la visión v1.0. |
 | 1.1 | 2026-11-29 | aprobado | Aclareo: aprobado del extracto ≠ visión completa aprobada. |
 | 1.2 | 2026-12-01 | aprobado | Stack técnico inicial (Phaser, Vite, JS, Vercel) según GUI-TEC-001. |
+| 1.3 | 2026-12-02 | aprobado | Paridad mecánica Mario/Luigi; diferencias solo visuales (decisión posterior al PDF). |
